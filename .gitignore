@@ -1,8 +1,9 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -10,17 +11,47 @@ __pycache__/
 # Virtual environments
 venv/
 .venv/
+env/
 
 # Data
 data/raw/
 data/processed/
 data/embeddings/
 
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+models/
+checkpoints/
+
+# Model and library caches
+.cache/
+huggingface_cache/
+
+# Generated embeddings and serialized data
+*.npy
+*.npz
+*.pkl
+
+# Vector database storage
+chroma_db/
+.chroma/
+
 # Logs
 *.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
 
 # IDE
 .vscode/
+.idea/
 
 # Jupyter
 .ipynb_checkpoints/
