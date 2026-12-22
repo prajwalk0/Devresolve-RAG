@@ -9,13 +9,29 @@ The goal of this project is to explore how retrieval strategies, document proces
 ## Development Roadmap
 
 ### Phase 1 — Document Processing
+
+#### 1.1 Document Exploration
+
 - [x] Collect PostgreSQL documentation
-- [ ] Implement PDF loading and text extraction
+- [x] Load PDF using PyMuPDF
+- [x] Inspect document metadata
+- [x] Extract and analyze individual page content
+- [x] Explore the table of contents (TOC)
+- [x] Extract chapter titles and starting pages
+- [x] Identify relevant chapters for initial retrieval
+- [x] Identify potential text preprocessing challenges
+
+#### 1.2 Document Ingestion and Preprocessing
+
+- [ ] Calculate chapter boundaries
+- [ ] Extract selected chapters programmatically
+- [ ] Implement a reusable PDF loader
 - [ ] Clean and preprocess extracted text
+- [ ] Preserve document and page-level metadata
 - [ ] Implement document chunking
-- [ ] Extract and preserve metadata
 
 ### Phase 2 — Retrieval Pipeline
+
 - [ ] Generate vector embeddings
 - [ ] Integrate PostgreSQL with pgvector
 - [ ] Implement semantic search
@@ -23,19 +39,22 @@ The goal of this project is to explore how retrieval strategies, document proces
 - [ ] Implement source citations
 
 ### Phase 3 — Advanced Retrieval
+
 - [ ] Implement full-text search
 - [ ] Implement hybrid search using Reciprocal Rank Fusion
 - [ ] Implement cross-encoder reranking
 - [ ] Experiment with query transformation
 
 ### Phase 4 — Evaluation
+
 - [ ] Create an evaluation dataset
 - [ ] Evaluate retrieval performance
 - [ ] Compare retrieval strategies
 - [ ] Evaluate answer faithfulness and relevance
 
 ### Phase 5 — API and Deployment
-- [ ] Build REST API using FastAPI
+
+- [ ] Build a REST API using FastAPI
 - [ ] Implement logging and error handling
 - [ ] Write automated tests
 - [ ] Containerize using Docker
@@ -56,6 +75,33 @@ The goal of this project is to explore how retrieval strategies, document proces
 
 [PostgreSQL 17 Official Documentation](https://www.postgresql.org/docs/17/)
 
+### Dataset Overview
+
+| Attribute | Details |
+|-----------|---------|
+| Document version | PostgreSQL 17.12 |
+| Document format | PDF |
+| Total pages | 3,120 |
+| Table of contents entries | 3,983 |
+| Numbered chapters | 69 |
+
+### Initial Document Selection
+
+The initial retrieval corpus will focus on chapters relevant to
+database configuration, authentication, and access management.
+
+| Chapter | Title | PDF Pages | Total Pages |
+|---------|-------|-----------|-------------|
+| 19 | Server Configuration | 661–749 | 89 |
+| 20 | Client Authentication | 750–772 | 23 |
+| 21 | Database Roles | 773–780 | 8 |
+| | **Total** | | **120** |
+
+The document collection will be expanded incrementally as the
+retrieval pipeline develops.
+
 ## Project Status
 
 Under active development.
+
+**Current Phase:** Document Ingestion and Preprocessing
