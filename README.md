@@ -23,11 +23,11 @@ The goal of this project is to explore how retrieval strategies, document proces
 
 #### 1.2 Document Ingestion and Preprocessing
 
-- [ ] Calculate chapter boundaries
-- [ ] Extract selected chapters programmatically
-- [ ] Implement a reusable PDF loader
+- [x] Calculate chapter boundaries for selected chapters
+- [x] Extract selected chapters programmatically
+- [x] Implement a reusable PDF loader
+- [x] Preserve document and page-level metadata
 - [ ] Clean and preprocess extracted text
-- [ ] Preserve document and page-level metadata
 - [ ] Implement document chunking
 
 ### Phase 2 — Retrieval Pipeline
