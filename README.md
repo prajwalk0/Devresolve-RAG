@@ -27,7 +27,13 @@ The goal of this project is to explore how retrieval strategies, document proces
 - [x] Extract selected chapters programmatically
 - [x] Implement a reusable PDF loader
 - [x] Preserve document and page-level metadata
-- [ ] Clean and preprocess extracted text
+- [x] Analyze extracted text and identify formatting inconsistencies
+- [x] Identify recurring headers and numeric footers
+- [x] Implement initial header and footer removal logic
+- [ ] Validate header and footer removal
+- [ ] Normalize whitespace and unnecessary line breaks
+- [ ] Preserve SQL statements and technical formatting
+- [ ] Implement a reusable text preprocessing module
 - [ ] Implement document chunking
 
 ### Phase 2 — Retrieval Pipeline
