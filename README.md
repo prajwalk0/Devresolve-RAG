@@ -30,7 +30,10 @@ The goal of this project is to explore how retrieval strategies, document proces
 - [x] Analyze extracted text and identify formatting inconsistencies
 - [x] Identify recurring headers and numeric footers
 - [x] Implement initial header and footer removal logic
-- [ ] Validate header and footer removal
+- [x] Validate header and footer removal
+- [x] Preserved original metadata using shallow copies
+- [x] Added printed page numbers to metadata.
+- [x] Verified zero empty pages and zero missing printed page numbers
 - [ ] Normalize whitespace and unnecessary line breaks
 - [ ] Preserve SQL statements and technical formatting
 - [ ] Implement a reusable text preprocessing module
