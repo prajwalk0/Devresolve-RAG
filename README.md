@@ -29,15 +29,21 @@ The goal of this project is to explore how retrieval strategies, document proces
 - [x] Preserve document and page-level metadata
 - [x] Analyze extracted text and identify formatting inconsistencies
 - [x] Identify recurring headers and numeric footers
-- [x] Implement initial header and footer removal logic
-- [x] Validate header and footer removal
-- [x] Preserved original metadata using shallow copies
-- [x] Added printed page numbers to metadata.
-- [x] Verified zero empty pages and zero missing printed page numbers
-- [ ] Normalize whitespace and unnecessary line breaks
-- [ ] Preserve SQL statements and technical formatting
-- [ ] Implement a reusable text preprocessing module
-- [ ] Implement document chunking
+- [x] Implement and validate header and footer removal
+- [x] Preserve printed page numbers as metadata
+- [x] Normalize trailing whitespace
+- [x] Preserve line breaks and technical indentation
+- [x] Implement a reusable text preprocessing module
+- [x] Validate preprocessing results using assertions
+
+#### 1.3 Document Chunking
+
+- [ ] Analyze document lengths and token distributions
+- [ ] Implement baseline chunking
+- [ ] Experiment with chunk sizes and overlap
+- [ ] Explore structure-aware chunking
+- [ ] Preserve source metadata across chunks
+- [ ] Validate generated chunks
 
 ### Phase 2 — Retrieval Pipeline
 
