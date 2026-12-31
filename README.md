@@ -38,12 +38,15 @@ The goal of this project is to explore how retrieval strategies, document proces
 
 #### 1.3 Document Chunking
 
-- [ ] Analyze document lengths and token distributions
-- [ ] Implement baseline chunking
-- [ ] Experiment with chunk sizes and overlap
-- [ ] Explore structure-aware chunking
-- [ ] Preserve source metadata across chunks
-- [ ] Validate generated chunks
+- [x] Analyze document character and word distributions
+- [x] Investigate embedding model sequence length constraints
+- [x] Analyze token distribution using the MPNet tokenizer
+- [x] Implement token-aware recursive text splitting
+- [x] Inspect chunk boundaries and overlap behavior
+- [x] Preserve and enrich chunk-level metadata
+- [x] Validate generated chunks against embedding model limits
+- [ ] Experiment with alternative chunk sizes and overlap
+- [ ] Implement a reusable document chunking module
 
 ### Phase 2 — Retrieval Pipeline
 
